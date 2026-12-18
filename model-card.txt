@@ -1,0 +1,65 @@
+
+MODEL CARD
+==========
+
+1. Project
+Customer Churn Prediction - Task 04
+Dataset: Synthetic practice dataset
+Records: 160
+Features: 4
+Target: churn
+
+2. Model Information
+Model: Logistic Regression
+Implementation: Python and NumPy
+Training method: Gradient Descent
+Learning rate: 0.01
+Epochs: 3000
+Selected classification threshold: 0.20
+
+3. Data Preparation
+- Selected tenure_months, monthly_charge, tickets and contract.
+- Converted contract into numerical dummy variables.
+- Standardized features using training data statistics.
+- Split data by customer ID to avoid placing the same ID
+  in both training and testing groups.
+- Training: 120 records from 6 customer IDs.
+- Testing: 40 records from 2 customer IDs.
+
+4. Final Test Results
+Accuracy: 72.50%
+Precision: 44.44%
+Recall: 40.00%
+F1 Score: 42.11%
+
+Confusion Matrix:
+True Negative: 25
+False Positive: 5
+False Negative: 6
+True Positive: 4
+
+5. Validation
+Normal dataset: PASS
+Empty dataset: PASS
+Invalid churn value: PASS
+
+6. Limitations
+- Dataset contains only 160 records and 8 unique customer IDs.
+- Only 2 customer IDs were used for testing.
+- Repeated customer IDs have multiple records.
+- The chronological meaning of repeated records is unknown.
+- The model has limited churn detection performance.
+- Results may not generalize to real customers.
+- Observed associations do not establish causation.
+- Threshold selection used a small training sample.
+
+7. Intended Use
+Educational demonstration and experimentation only.
+Not suitable for real-world customer decisions or
+automatic retention actions.
+
+8. Recommendations
+Conduct controlled retention experiments.
+Collect more representative data.
+Evaluate the model using more independent customers.
+Monitor precision, recall and F1 score.

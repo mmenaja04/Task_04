@@ -1,0 +1,67 @@
+
+CUSTOMER RETENTION MEMO
+=======================
+
+Project: Customer Churn Prediction - Task 04
+
+1. Objective
+The objective is to identify possible customer churn patterns
+and recommend retention experiments using the synthetic dataset.
+
+2. Key Findings
+- 160 records were analyzed.
+- 32 records (20%) had a churn label of 1.
+- Churn records had lower average tenure.
+- Churn records had slightly higher average support tickets.
+- Quarterly contracts showed a slightly higher churn rate
+  than monthly and annual contracts.
+
+These findings are associations and do not prove causation.
+Repeated customer IDs also mean records should not be treated
+as independent customers.
+
+3. Model Performance
+The logistic regression model achieved:
+Accuracy: 72.50%
+Precision: 44.44%
+Recall: 40.00%
+F1 Score: 42.11%
+
+The model correctly identified 4 of the 10 churn records
+in the test set. Therefore, its predictions should not be
+used as reliable customer-level decisions.
+
+4. Recommended Retention Experiments
+
+Experiment 1: Customer Support Follow-up
+Target: Customers with multiple support tickets.
+Action: Provide proactive support follow-ups.
+Measure: Churn rate and customer satisfaction.
+
+Experiment 2: New Customer Engagement
+Target: Newer customers.
+Action: Provide onboarding guidance and check-ins.
+Measure: 30-day and 60-day retention.
+
+Experiment 3: Contract Experience
+Target: Quarterly-contract customers.
+Action: Explain renewal options and collect feedback.
+Measure: Renewal rate and churn rate.
+
+5. Evaluation Plan
+- Compare each experiment group with a control group.
+- Measure outcomes over a defined period.
+- Track customer satisfaction and retention.
+- Review results before recommending wider use.
+- Do not assume an experiment is successful without evidence.
+
+6. Limitations
+The dataset is synthetic and contains only 8 unique customer IDs.
+The model has limited evaluation evidence and may not generalize.
+The proposed experiments are hypotheses that require testing.
+
+7. Conclusion
+The analysis provides an educational example of churn
+prediction, validation and retention planning.
+Further data collection and controlled experiments are
+recommended before considering practical application.

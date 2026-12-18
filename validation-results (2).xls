@@ -1,0 +1,4 @@
+Test Case,Expected Result,Observed Result,Status
+Normal Dataset,No errors,[],PASS
+Empty Dataset,Dataset is empty,['Dataset is empty'],PASS
+Invalid Churn Value,Churn must contain only 0 or 1,['Churn must contain only 0 or 1'],PASS
